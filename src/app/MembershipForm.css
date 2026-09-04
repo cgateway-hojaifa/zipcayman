@@ -98,9 +98,10 @@ img {
 .complete-order {
   width: 100%;
   border: none;
-  background-color: #4f7078;
+  background-color: #bca440;
   border-radius: 5px;
   color: #fff;
+  font-family: "Poppins", Helvetica, Arial, sans-serif;
   font-size: 32px;
   padding: 20px;
   cursor: pointer;
@@ -119,10 +120,16 @@ img {
 }
 
 .payment-fail:hover,
-.payment-success:hover,
-.complete-order:hover {
+.payment-success:hover {
   opacity: 0.9;
   background-color: #041e2e;
+}
+
+/* The pay button is brand olive, so it darkens within its own hue on hover
+   rather than jumping to the navy used by the status buttons. */
+.complete-order:hover {
+  opacity: 0.9;
+  background-color: #9e8936;
 }
 
 /* Centre the access card in the space left between the header and footer
